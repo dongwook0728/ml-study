@@ -1,0 +1,413 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyN9GmKpMzcB79LFVLoRATXg",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/dongwook0728/ml-study/blob/main/ml_study_1.%ED%8C%8C%EC%9D%B4%EC%8D%AC%EA%B8%B0%EC%B4%88\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "obgjAKSDhfsx",
+        "outputId": "2881b841-2dc9-4abc-d622-507be09db00c"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "짝수\n"
+          ]
+        }
+      ],
+      "source": [
+        "a = 19\n",
+        "b = 12\n",
+        "\n",
+        "if a * b * 3 % 2 == 0:\n",
+        "  print(\"짝수\")\n",
+        "else:\n",
+        "  print(\"홀수\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# 1. 문자열을 정수로 변환\n",
+        "string_num = \"100\"\n",
+        "real_num = int(string_num)\n",
+        "print(real_num + 50)  # 정수로 변환되었기 때문에 덧셈이 가능합니다. (출력: 150)\n",
+        "\n",
+        "# 2. 실수를 정수로 변환 (소수점 이하 버림)\n",
+        "pi = 3.14\n",
+        "print(int(pi))  # 출력: 3"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "GAbaO740cR7B",
+        "outputId": "6b3ae64d-3e31-43c5-f09c-183c9667ac4e"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "150\n",
+            "3\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a=9\n",
+        "i=1\n",
+        "\n",
+        "while i <= 9:\n",
+        "  print(f\"{a} X {i} = {a * i}\")\n",
+        "  i += 1"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "o10Kw2U3eSPg",
+        "outputId": "ec3698b6-698d-4bf1-8195-6c013620ee20"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "9 X 1 = 9\n",
+            "9 X 2 = 18\n",
+            "9 X 3 = 27\n",
+            "9 X 4 = 36\n",
+            "9 X 5 = 45\n",
+            "9 X 6 = 54\n",
+            "9 X 7 = 63\n",
+            "9 X 8 = 72\n",
+            "9 X 9 = 81\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a=8\n",
+        "\n",
+        "for i in range(1,10):\n",
+        "  print(f\"{a} X {i} = {a*i}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "WMG33w33eSj_",
+        "outputId": "5310875c-2ef7-49af-dae0-a283c81e10d3"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "8 X 1 = 8\n",
+            "8 X 2 = 16\n",
+            "8 X 3 = 24\n",
+            "8 X 4 = 32\n",
+            "8 X 5 = 40\n",
+            "8 X 6 = 48\n",
+            "8 X 7 = 56\n",
+            "8 X 8 = 64\n",
+            "8 X 9 = 72\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "만= 1,'가',34,2,1\n",
+        "print(강[1])\n",
+        "print(만)\n",
+        "print(tuple_1)\n",
+        "\n",
+        "# 이게 객체 지향이구나.. 지정을 해버리면 지워도 기억이"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5ABPoLG6eSoP",
+        "outputId": "fabd6825-ee66-44aa-fa15-b188f9e82312"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "가\n",
+            "(1, '가', 34, 2, 1)\n",
+            "0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "tuple_1=0\n",
+        "print(len(강))\n",
+        "\n",
+        "#튜플: 순서있고 중복가능, 변경,삭제 불가"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ZixphjT6eSrQ",
+        "outputId": "c690fd39-ac2f-4575-9e5c-8cbbe3090b5a"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "5\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "set={'가',2,3,4}\n",
+        "print(set)\n",
+        "\n",
+        "#세트: 순서없고, 중복불가 ={}, = set({}), set.add,remove,copy,clear"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "LtJds2EueSuS",
+        "outputId": "1e8779b6-8f70-4c30-e973-1f0ee9176f12"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "{2, 3, 4, '가'}\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "list_1=[1,2,3,4,4,5,6,6]\n",
+        "list_1.append(7)\n",
+        "print(list_1)\n",
+        "list_1.sort(reverse=True)\n",
+        "print(list_1)\n",
+        "list_1.remove(7)\n",
+        "print(list_1)\n",
+        "\n",
+        "#리스트: 순서있고,중복가능, 인덱스로 변경, =[]로 생성, list.append,remove,insert(인덱스,데이터),copy,\n",
+        "#정렬:.reverse, 오름차순:.sort, 내림차순:.sort(reverse=true)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "x3RPJzHynyjg",
+        "outputId": "48406afa-f199-440c-9a65-784701f1e7b1"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[1, 2, 3, 4, 4, 5, 6, 6, 7]\n",
+            "[7, 6, 6, 5, 4, 4, 3, 2, 1]\n",
+            "[6, 6, 5, 4, 4, 3, 2, 1]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "dict_1 = {'name': '권동욱', 'birth': '7/28'}\n",
+        "print(dict_1['birth'])\n",
+        "dict_1['name']='조민희'\n",
+        "print(dict_1)\n",
+        "\n",
+        "#딕셔너리: 사전식, 키:값, 키변경 불가-> 삭제후 재생성, 추가: 위처럼 인덱스 혹은 dict.update({}), 변경: 위처럼, 삭제: del dict[키] 키 삭제시 값까지 모두 삭제됨"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "CR5LXQBinyl4",
+        "outputId": "5398adfb-1d3f-4327-ce39-13614714a744"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "7/28\n",
+            "{'name': '조민희', 'birth': '7/28'}\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# 함수 저의 list 숫자들의 합\n",
+        "def sum_list(list_1):\n",
+        "  sum_1 = 0\n",
+        "  for i in list_1:\n",
+        "    sum_1 += i\n",
+        "  return sum_1\n",
+        "print(list_1)\n",
+        "sum1 = sum_list(list_1)\n",
+        "print(sum1)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Ugo9D6YQnyn4",
+        "outputId": "91de88c9-feaf-4136-cc29-fa014f4a20b4"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[6, 6, 5, 4, 4, 3, 2, 1]\n",
+            "31\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import math\n",
+        "\n",
+        "def check_prime(x):\n",
+        "  if x < 2:\n",
+        "    return False\n",
+        "  for i in range(2, math.isqrt(x) + 1):\n",
+        "    if x % i == 0:\n",
+        "      return False\n",
+        "  return True\n",
+        "\n",
+        "number = int(input(\"정수를 입력하세요: \"))\n",
+        "result = check_prime(number)\n",
+        "\n",
+        "if result:\n",
+        "  print(f\"{number}은 소수입니다.\")\n",
+        "else:\n",
+        "  print(f\"{number}은 소수가 아닙니다.\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ZvRSPRCknyqx",
+        "outputId": "1ee4b37d-eaa1-400e-c050-af8f4a06fc42"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "정수를 입력하세요: 1\n",
+            "1은 소수가 아닙니다.\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def list_average(x):\n",
+        "  if len(x) == 0:\n",
+        "    return None\n",
+        "  list_sum = 0\n",
+        "  length =0\n",
+        "  for i in x:\n",
+        "    list_sum += i\n",
+        "    length += 1\n",
+        "  return list_sum / length\n",
+        "\n",
+        "list_2 = []\n",
+        "r = list_average(list_2)\n",
+        "\n",
+        "print(r)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "liCepYSP-9lG",
+        "outputId": "7720a171-c028-4342-de51-c98b74346ba0"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "None\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
